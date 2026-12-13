@@ -69,7 +69,7 @@ Each folder typically contains:
 | Misc | [Gelotophobia](SpookyCTF_Write-Up/Misc/Gelotophobia/README.md) |
 | Misc | [Hashphobia](SpookyCTF_Write-Up/Misc/Hashphobia/README.md) |
 | Misc | [Xenoglossophobia (Serial Capture)](SpookyCTF_Write-Up/Misc/Xenoglossophobia/README.md) |
-| Web | [J*b Application](SpookyCTF_Write-Up/web/J_b_Application/README.md) |
+| Web | [J*b Application](SpookyCTF_Write-Up/web/Job_Application/README.md) |
 
 ---
 
