@@ -64,8 +64,11 @@ Each folder typically contains:
 | Crypto | [Diagraphephobia](SpookyCTF_Write-Up/Crypto/Diagraphephobia/README.md) |
 | Crypto | [No Nonsense On This Server](SpookyCTF_Write-Up/Crypto/NoNonsenseOnThisServer/README.md) |
 | Forensics | [Arachnophobia (Tangled)](SpookyCTF_Write-Up/Forensics/Arachnophobia/README.md) |
+| Forensics | [Cleithrophobia](SpookyCTF_Write-Up/Forensics/Cleithrophobia/README.md) |
 | Forensics | [Phasmophobia](SpookyCTF_Write-Up/Forensics/Phasmophobia/README.md) |
+| Forensics | [StashTheHash](SpookyCTF_Write-Up/Forensics/StashtheHash/README.md) |
 | Forensics | [The Haunted Portrait](SpookyCTF_Write-Up/Forensics/the_hunt_potrait/README.md) |
+| Forensics | [Tormented-Tanny](SpookyCTF_Write-Up/Forensics/Tormented-Tanny/README.md) |
 | Misc | [Gelotophobia](SpookyCTF_Write-Up/Misc/Gelotophobia/README.md) |
 | Misc | [Hashphobia](SpookyCTF_Write-Up/Misc/Hashphobia/README.md) |
 | Misc | [Xenoglossophobia (Serial Capture)](SpookyCTF_Write-Up/Misc/Xenoglossophobia/README.md) |
