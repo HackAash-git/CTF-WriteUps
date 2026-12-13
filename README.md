@@ -45,6 +45,34 @@ Each folder typically contains:
 
 ---
 
+## 🏁 CTF Index
+
+| CTF | Write-up |
+|---|---|
+| RAIT CTF | [RAIT-CTF_Write-Up](RAIT-CTF_Write-Up/WriteUp.md) |
+| RAIT CTF Finals | [The_Eagle_Eye_rait_report.pdf](RAIT-CTF_Finals_Write-Up/The_Eagle_Eye_rait_report.pdf) |
+| InfoSec University Hackathon (Synchrony CTF), Round 2 | [Synchrony_CTF_Write-Up](Synchrony_CTF_Write-Up/WriteUp.md) |
+| SpookyCTF 2026 | [SpookyCTF_Write-Up](SpookyCTF_Write-Up/) (see below) |
+
+### SpookyCTF 2026
+
+| Category | Challenge |
+|---|---|
+| Bin/Rev | [ElvesCanBeSpookyToo](SpookyCTF_Write-Up/BinRev/ElvesCanBeSpookyToo/README.md) |
+| Bin/Rev | [Frankenstein’s Password Generator](SpookyCTF_Write-Up/BinRev/Frankensteins_Password_Generator/README.md) |
+| Crypto | [Cyberphobia (Spooky Keystreams)](SpookyCTF_Write-Up/Crypto/Cyberphobia_SpOoKy_KeYsTrEaMs/README.md) |
+| Crypto | [Diagraphephobia](SpookyCTF_Write-Up/Crypto/Diagraphephobia/README.md) |
+| Crypto | [No Nonsense On This Server](SpookyCTF_Write-Up/Crypto/NoNonsenseOnThisServer/README.md) |
+| Forensics | [Arachnophobia (Tangled)](SpookyCTF_Write-Up/Forensics/Arachnophobia/README.md) |
+| Forensics | [Phasmophobia](SpookyCTF_Write-Up/Forensics/Phasmophobia/README.md) |
+| Forensics | [The Haunted Portrait](SpookyCTF_Write-Up/Forensics/the_hunt_potrait/README.md) |
+| Misc | [Gelotophobia](SpookyCTF_Write-Up/Misc/Gelotophobia/README.md) |
+| Misc | [Hashphobia](SpookyCTF_Write-Up/Misc/Hashphobia/README.md) |
+| Misc | [Xenoglossophobia (Serial Capture)](SpookyCTF_Write-Up/Misc/Xenoglossophobia/README.md) |
+| Web | [J*b Application](SpookyCTF_Write-Up/web/J_b_Application/README.md) |
+
+---
+
 ## ⚠️ Disclaimer
 
 These write-ups are for **educational purposes only**.  
