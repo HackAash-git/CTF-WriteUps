@@ -53,6 +53,7 @@ Each folder typically contains:
 | RAIT CTF Finals | [The_Eagle_Eye_rait_report.pdf](RAIT-CTF_Finals_Write-Up/The_Eagle_Eye_rait_report.pdf) |
 | InfoSec University Hackathon (Synchrony CTF), Round 2 | [Synchrony_CTF_Write-Up](Synchrony_CTF_Write-Up/WriteUp.md) |
 | SpookyCTF 2026 | [SpookyCTF_Write-Up](SpookyCTF_Write-Up/) (see below) |
+| N0v4CTF | [N0v4CTF](N0v4CTF/) (see below) |
 
 ### SpookyCTF 2026
 
@@ -73,6 +74,15 @@ Each folder typically contains:
 | Misc | [Hashphobia](SpookyCTF_Write-Up/Misc/Hashphobia/README.md) |
 | Misc | [Xenoglossophobia (Serial Capture)](SpookyCTF_Write-Up/Misc/Xenoglossophobia/README.md) |
 | Web | [J*b Application](SpookyCTF_Write-Up/web/Job_Application/README.md) |
+
+### N0v4CTF
+
+| Category | Challenge |
+|---|---|
+| Forensics | [Beyond the Surface](N0v4CTF/Forensics/Beyond_the_surface/README.md) |
+| Forensics | [Draftbox AI (last_shift)](N0v4CTF/Forensics/Draftbox_AI/README.md) |
+| Pwn | [LogBook](N0v4CTF/Pwn/LogBook/README.md) |
+| Pwn | [Potal_gate](N0v4CTF/Pwn/Potal_gate/README.md) |
 
 ---
 
