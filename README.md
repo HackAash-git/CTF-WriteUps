@@ -54,6 +54,7 @@ Each folder typically contains:
 | InfoSec University Hackathon (Synchrony CTF), Round 2 | [Synchrony_CTF_Write-Up](Synchrony_CTF_Write-Up/WriteUp.md) |
 | SpookyCTF 2026 | [SpookyCTF_Write-Up](SpookyCTF_Write-Up/) (see below) |
 | N0v4CTF | [N0v4CTF](N0v4CTF/) (see below) |
+| VishwaCTF | [VishwaCTF](VishwaCTF/) (see below) |
 
 ### SpookyCTF 2026
 
@@ -83,6 +84,19 @@ Each folder typically contains:
 | Forensics | [Draftbox AI (last_shift)](N0v4CTF/Forensics/Draftbox_AI/README.md) |
 | Pwn | [LogBook](N0v4CTF/Pwn/LogBook/README.md) |
 | Pwn | [Potal_gate](N0v4CTF/Pwn/Potal_gate/README.md) |
+
+### VishwaCTF
+
+| Category | Challenge |
+|---|---|
+| Forensics | [BOOT](VishwaCTF/Forensics/boot/README.md) |
+| Forensics | [Dead Drop](VishwaCTF/Forensics/dead_drop/README.md) |
+| Forensics | [Double Face](VishwaCTF/Forensics/double_face/README.md) |
+| Forensics | [Fragmented Evidence](VishwaCTF/Forensics/fragmented_evidence/README.md) |
+| Forensics | [Hidden Network](VishwaCTF/Forensics/hidden_network/README.md) |
+| Forensics | [Network Nuance](VishwaCTF/Forensics/network_nuance/README.md) |
+| Forensics | [Palette Trick](VishwaCTF/Forensics/palette_trick/README.md) |
+| Miscellaneous | [UnderWorld (Part 1)](VishwaCTF/Miscellaneous/underworld-p1/README.md) |
 
 ---
 
